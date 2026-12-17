@@ -1,0 +1,22 @@
+{
+  "name": "packetpulse-workbench",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite", "build": "tsc -b && vite build", "typecheck": "tsc -b --noEmit"},
+  "dependencies": {
+    "@clerk/react": "6.17.0",
+    "@clerk/ui": "1.38.1",
+    "@tanstack/react-query": "5.101.4",
+    "@vitejs/plugin-react": "6.0.4",
+    "lucide-react": "1.27.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-router-dom": "7.18.4",
+    "sonner": "2.0.7",
+    "tailwindcss": "4.3.3",
+    "@tailwindcss/vite": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.1.5"
+  }
+}
